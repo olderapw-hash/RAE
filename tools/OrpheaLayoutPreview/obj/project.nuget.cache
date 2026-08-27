@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wpWUYqR6sQY=",
+  "success": true,
+  "projectFilePath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\OrpheaLayoutPreview\\OrpheaLayoutPreview.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mende\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\mende\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net481\\1.0.3\\microsoft.netframework.referenceassemblies.net481.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

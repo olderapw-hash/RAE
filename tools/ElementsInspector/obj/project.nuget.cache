@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "lIQ8yBALppU=",
+  "success": false,
+  "projectFilePath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\ElementsInspector\\ElementsInspector.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Falha ao recuperar informações sobre 'Microsoft.NETFramework.ReferenceAssemblies' da origem remota 'https://api.nuget.org/v3-flatcontainer/microsoft.netframework.referenceassemblies/index.json'.\r\n  Foi feita uma tentativa de acesso a um soquete de uma maneira que é proibida pelas permissões de acesso. (api.nuget.org:443)\r\n  Foi feita uma tentativa de acesso a um soquete de uma maneira que é proibida pelas permissões de acesso.",
+      "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\ElementsInspector\\ElementsInspector.csproj",
+      "filePath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\ElementsInspector\\ElementsInspector.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

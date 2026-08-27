@@ -1,0 +1,14 @@
+ORPHEA CORE 1.0 — MANUAL RÁPIDO
+Compatibilidade homologada: Perfect World 1.7.4, elements.data 352 e tasks.data 189.
+
+1. Faça login com a conta vinculada à licença.
+2. Abra o perfil do servidor ou selecione a pasta do cliente.
+3. Carregue elements.data. Ao abrir Task, as referências do Elements serão compartilhadas automaticamente.
+4. Antes de salvar, preserve uma cópia do cliente e do servidor.
+5. Aguarde a validação pós-salvamento antes de publicar arquivos.
+6. Use Arquivo > Central de diagnóstico para verificar memória, compatibilidade e logs.
+7. Use Arquivo > Recuperação automática ou Backups e restauração após qualquer falha.
+8. Consulte Ajuda > Manual do Orphea Core para o manual completo integrado.
+
+Atualizações oficiais são verificadas por versão interna, tamanho, SHA-256 e assinatura RSA-3072.
+O canal Estável é recomendado para produção; o canal Beta é destinado a validação antecipada.

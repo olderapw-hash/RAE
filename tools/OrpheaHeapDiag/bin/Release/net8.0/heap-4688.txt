@@ -1,0 +1,82 @@
+PID 4688 | Heap enumerado: 3.307,9 MB
+MB	Objetos	Tipo
+1.280,0	6	tasks.TASK_EXPRESSION[][]
+1.280,0	6	System.Char[][]
+343,0	38.953	Free
+147,6	6.449.468	tasks.TASK_EXPRESSION
+61,5	75.648	System.Object[]
+57,4	294.830	System.Byte[]
+51,5	100.775	tasks.TASK_EXPRESSION[]
+18,1	139.970	System.String
+14,6	100.813	System.Char[]
+13,5	176.468	REFERENCE_ENTRY
+11,2	491.091	System.Single
+7,0	304.743	System.Int32
+6,6	3	PCK+PCK_FILE_TABLE_ENTRY[]
+2,7	7.114	System.Int32[]
+2,0	2.724	REFERENCE_ENTRY[]
+0,8	2	System.Collections.Generic.Dictionary<System.Int32, System.String>+Entry[]
+0,8	4	System.Collections.Generic.Dictionary<System.String, System.Int32>+Entry[]
+0,7	4.696	System.String[]
+0,6	214	System.Object[][]
+0,5	10.571	System.Drawing.Bitmap
+0,4	1	System.Collections.Generic.Dictionary<System.Int32, QUEST_INFO>+Entry[]
+0,4	2	System.Int64[]
+0,4	16.431	System.UInt32
+0,3	6	System.Collections.Generic.Dictionary<System.Int32, System.Int32>+Entry[]
+0,3	153	System.Collections.Generic.Dictionary<System.String, FIELD_TYPE_INFO>+Entry[]
+0,3	327	System.Windows.Forms.ToolStripDropDownMenu
+0,3	1	System.Collections.Generic.Dictionary<System.String, System.Drawing.Bitmap>+Entry[]
+0,2	2.716	System.Collections.Generic.Dictionary<System.Int32, ELEMENTS_REFERENCES_SUITE>+Entry[]
+0,2	2.184	System.Windows.Forms.PropertyStore+ObjectEntry[]
+0,2	6.136	SkillInfo
+0,2	2.723	ELEMENTS_REFERENCES_SUITE
+0,2	2.716	System.Collections.Generic.Dictionary<System.Int32, ELEMENTS_REFERENCES_SUITE>
+0,2	5.101	System.ComponentModel.EventHandlerList+ListEntry
+0,2	2	System.Collections.Generic.Dictionary<System.Int32, SkillInfo>+Entry[]
+0,2	3.018	System.EventHandler
+0,1	214	FIELD_DATA_TYPE[]
+0,1	330	System.Windows.Forms.ToolStripMenuItem
+0,1	3	System.Collections.Generic.Dictionary<System.Int32, System.Collections.Generic.Dictionary<System.Int32, ELEMENTS_REFERENCES_SUITE>>+Entry[]
+0,1	1	QUEST_INFO[]
+0,1	349	System.Windows.Forms.ToolStripGrip
+0,1	990	System.Windows.Forms.Control+ControlNativeWindow
+0,1	2.723	System.Collections.Generic.List<REFERENCE_ENTRY>
+0,1	1.813	System.Windows.Forms.PropertyStore+IntegerEntry[]
+0,1	859	System.Reflection.RuntimeMethodInfo
+0,1	981	System.Windows.Forms.CreateParams
+0,1	214	eList
+0,1	213	FIELDTYPE[]
+0,1	2.233	System.Windows.Forms.PropertyStore
+0,1	1.610	System.Collections.ArrayList
+0,1	204	System.Collections.Hashtable+bucket[]
+0,1	61	System.Collections.Generic.Dictionary<System.Int32, System.Int32[]>+Entry[]
+0,1	1.901	System.ComponentModel.EventHandlerList
+0,1	357	System.Windows.Forms.ToolStripItemInternalLayout+ToolStripItemLayoutOptions
+0,1	1.498	System.Windows.Forms.PropertyStore+PaddingWrapper
+0,1	1.495	System.Windows.Forms.PropertyStore+ColorWrapper
+0,1	357	System.Windows.Forms.ButtonInternal.ButtonBaseAdapter+LayoutData
+0,1	2.188	System.WeakReference
+0,0	920	System.String[][]
+0,0	480	System.Text.RegularExpressions.Regex
+0,0	1.952	System.Windows.Forms.PropertyStore+SizeWrapper
+0,0	1	System.Collections.Generic.Dictionary<System.Int32, System.String[][]>+Entry[]
+0,0	717	System.RuntimeType
+0,0	6	System.Collections.Generic.Dictionary<System.String, System.String>+Entry[]
+0,0	471	System.Text.RegularExpressions.RegexBoyerMoore
+0,0	471	System.Text.RegularExpressions.RegexCode
+0,0	512	System.Action<System.Int32, System.Int32>
+0,0	93	System.Windows.Forms.PictureBox
+0,0	881	System.Windows.Forms.LayoutEventArgs
+0,0	399	System.Windows.Forms.MouseEventHandler
+0,0	432	System.Windows.Forms.HScrollProperties
+0,0	432	System.Windows.Forms.VScrollProperties
+0,0	990	System.WeakReference<System.Windows.Forms.ToolStripControlHost>
+0,0	95	System.Windows.Forms.ToolStripSeparator
+0,0	280	System.IO.MemoryStream
+0,0	349	OrpheaThemeManager+ControlColors
+0,0	310	System.Drawing.Font
+0,0	84	System.Windows.Forms.Button
+0,0	898	System.Object
+0,0	335	System.Windows.Forms.ToolStripDropDownClosedEventHandler
+0,0	335	System.Windows.Forms.ToolStripItemClickedEventHandler

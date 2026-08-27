@@ -1,0 +1,15 @@
+ORPHEA — AMBIENTE DE TESTES DOS EDITORES
+
+Este pacote pertence ao contrato CONTRATO_INTEGRACAO_EDITORES.md.
+Não copiar seus arquivos sobre a instalação de produção.
+
+Executável:
+Universal data Editor.exe
+
+Fase ativa:
+Fase 1 — Integração segura do AI Editor.
+
+Como abrir:
+Editores > Editor de IA (aipolicy.data)
+
+Use somente cópias de arquivos .data durante a homologação.

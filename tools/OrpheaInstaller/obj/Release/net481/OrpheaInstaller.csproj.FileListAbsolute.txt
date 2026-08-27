@@ -1,0 +1,10 @@
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\obj\Release\net481\OrpheaInstaller.csproj.AssemblyReference.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\obj\Release\net481\OrpheaInstaller.GeneratedMSBuildEditorConfig.editorconfig
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\obj\Release\net481\OrpheaInstaller.AssemblyInfoInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\obj\Release\net481\OrpheaInstaller.AssemblyInfo.cs
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\obj\Release\net481\OrpheaInstaller.csproj.CoreCompileInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\bin\Release\net481\Instalador Orphea Core.exe.config
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\bin\Release\net481\Instalador Orphea Core.exe
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\bin\Release\net481\Instalador Orphea Core.pdb
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\obj\Release\net481\Instalador Orphea Core.exe
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaInstaller\obj\Release\net481\Instalador Orphea Core.pdb

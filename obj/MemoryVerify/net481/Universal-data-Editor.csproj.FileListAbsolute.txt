@@ -1,0 +1,138 @@
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\configs\PW\PW_types.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\configs\PW\PW_pt.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ConfigsComparer.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ConfigWindow.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\Domain2Editor.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\GShopEditor_PW.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\IconsWindow.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ItemsToolTip.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ItemsToolTip_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ItemsWindow.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ItemsWindow_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\Languages.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\MainWindow.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\MainWindow_clean.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\MainWindow_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\MethodsForm.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\MethodsForm_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ModelSelector.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\ModelSelector_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\NPCGenEditor.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\NPCGenEditor_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\PathEditor.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\PathEditor_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\Properties.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\RecipesPreview.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\RecipesPreview_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\RulesWindow.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\RulesWindow_ToolTips.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Lang\Strings.csv
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\- COMMANDS -.txt
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v106 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v108 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v115 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v12 = PW_v7.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v123 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v127 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v127 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v128 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v131 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v132 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v133 = PW_v101.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v136 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v145 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v156 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v168 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v169 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v181 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v191 = PW_v87.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v29 = PW_v27.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v69 = PW_v63.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v70 = PW_v69.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v77 = PW_v69.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Rules\PW_v80 = PW_v77.rules
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\configs\PW\configs\PW_1.5.3-seledit_v145.cfg
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\configs\PW\configs\PW_1.7.4_v352.cfg
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Orphea Core 1.5.3.exe.config
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Orphea Core 1.5.3.exe
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Orphea Core 1.5.3.pdb
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\System.Buffers.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\System.Memory.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\System.Numerics.Vectors.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\System.Resources.Extensions.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\System.Runtime.CompilerServices.Unsafe.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Cyotek.Windows.Forms.ImageBox.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\ICSharpCode.SharpZipLib.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Ionic.Zlib.Core.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Microsoft.Bcl.HashCode.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Microsoft.mshtml.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\NCalc.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Newtonsoft.Json.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Pfim.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\PhotoSauce.MagicScaler.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\SevenZipSharp.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\Yandex.Translate.NET.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\zlib.net.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\zlibnet.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\System.Threading.Tasks.Extensions.dll
+C:\174\RAE\Rody's Angelica Editor\bin\MemoryVerify\net481\IndexRange.dll
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Universal-data-Editor.csproj.AssemblyReference.cache
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Universal-data-Editor.csproj.SuggestedBindingRedirects.cache
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Orphea Core 1.5.3.exe.config
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ActionsHistoryViewer.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\AddonsEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\AddonsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\CategorySelector_FW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\CategorySelector_PW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ChangeValuesWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ClassMaskWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ConfigsComparer.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\CPKProtectionWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Domain2Editor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\DropEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ElementsPermissionsEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\EquipSlotMaskWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ExtraDropEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\FavoritesEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\FoodMaskWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\GShopEditor_FW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\GShopEditor_PW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\IconsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ImmunitiesWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ImportModeSelector.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\InputWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ItemsToolTip.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ItemsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\JoinWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\LinkingWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ListBoxWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\MainWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ModelSelector.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\NPCFlagsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\NpcGenDataEditor.DynamicObjectsForm.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\NpcGenDataEditor.LBLIBRARY.Properties.Resources.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\NpcGenDataEditor.MobsNpcsForm.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\NpcGenDataEditor.NPCGenEditorLukaForm.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\NpcGenDataEditor.ShowLocationWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\NPCGenEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\OctetsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\OperationsByID.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\PathEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\PCKProtectionWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ProbsEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Properties.Resources.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\RecipesPreview.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\ReplaceWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\SettingsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\SkillsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\sTASKedit.Forms.SetingFilesPathWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\sTASKedit.MainEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\TasksWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\TasksWindowWithType.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\TranslationWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Universal-data-Editor.csproj.GenerateResource.cache
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Universal-data-Editor.GeneratedMSBuildEditorConfig.editorconfig
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Universal-data-Editor.csproj.CoreCompileInputs.cache
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Universa.860CAFEF.Up2Date
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Orphea Core 1.5.3.exe
+C:\174\RAE\Rody's Angelica Editor\obj\MemoryVerify\net481\Orphea Core 1.5.3.pdb

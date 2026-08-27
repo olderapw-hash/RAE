@@ -1,0 +1,147 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>Orphea Core 1.5.3</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net481</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <GenerateResourceUsePreserializedResources>True</GenerateResourceUsePreserializedResources>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>branding\orphea-core.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="srcexemplo\**\*.cs" />
+    <Compile Remove="tools\**\*.cs" />
+    <EmbeddedResource Remove="srcexemplo\**\*.resx" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Runtime completo exigido pelos editores integrados. O build reduzido
+         continha apenas os perfis de Elements e, por isso, o Task nao
+         encontrava configs\config.ini e as imagens de fallback nao eram
+         implantadas. Os quatro arquivos mantidos em compat\1.5.3/1.7.4 sao
+         excluidos daqui porque as versoes corrigidas logo abaixo devem ser a
+         unica fonte desses destinos. -->
+    <Content Include="compat\runtime\configs\**\*"
+             Exclude="compat\runtime\configs\PW\configs\PW_1.5.3-seledit_v145.cfg;compat\runtime\configs\PW\configs\PW_1.7.4_v352.cfg;compat\runtime\configs\PW\PW_types.csv;compat\runtime\configs\PW\PW_pt.csv">
+      <Link>configs\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="compat\runtime\images\**\*">
+      <Link>images\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- O Task Editor depende destes dicionarios em tempo de execucao. Sem
+         eles a janela ate abre, mas todos os rotulos viram NOT FOUND KEY. -->
+    <Content Include="compat\runtime\localization\**\*">
+      <Link>localization\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- O visualizador de modelos e um processo auxiliar iniciado diretamente
+         de Application.StartupPath por MODEL_VIEWER.RunViewer. -->
+    <None Remove="compat\runtime\SKIPreview_RAE.exe" />
+    <Content Include="compat\runtime\SKIPreview_RAE.exe">
+      <Link>SKIPreview_RAE.exe</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Perfil oficial do Old PW 1.5.3. O elements.data desta base possui
+         assinatura 0x30000091 (versao interna 145). -->
+    <Content Include="compat\1.5.3\PW_1.5.3-seledit_v145.cfg">
+      <Link>configs\PW\configs\PW_1.5.3-seledit_v145.cfg</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="compat\1.5.3\PW_types.csv">
+      <Link>configs\PW\PW_types.csv</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- The supplied 1.7.4 server keeps element version 352 but loads eight
+         additional arrays. Always deploy its matching profile with the editor. -->
+    <Content Include="compat\1.7.4\PW_1.7.4_v352.cfg">
+      <Link>configs\PW\configs\PW_1.7.4_v352.cfg</Link>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="compat\1.7.4\PW_pt.csv">
+      <Link>configs\PW\PW_pt.csv</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+	<Content Include="Lang\**\*">
+	  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	</Content>
+	<Content Include="Rules\**\*">
+	  <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	</Content>
+	<EmbeddedResource Include="Task174FixedLayout.txt" />
+	<EmbeddedResource Include="branding\orphea-core-logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Keep net481 builds reproducible even when the machine does not have the
+         standalone .NET Framework 4.8.1 Developer Pack installed. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
+    <PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
+    <PackageReference Include="System.Memory" Version="4.6.3" />
+    <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.1.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+	<Reference Include="System.Security" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Xml" />
+	<Reference Include="System.IO.Compression" />
+	<Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="Yandex.Translate.NET">
+      <HintPath>lib\Yandex.Translate.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib">
+      <HintPath>lib\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.mshtml">
+      <HintPath>lib\Microsoft.mshtml.dll</HintPath>
+    </Reference>
+    <Reference Include="NCalc">
+      <HintPath>lib\NCalc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Services" />
+    <Reference Include="SevenZipSharp">
+      <HintPath>lib\SevenZipSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="zlib.net">
+      <HintPath>lib\zlib.net.dll</HintPath>
+    </Reference>
+    <Reference Include="Cyotek.Windows.Forms.ImageBox">
+      <HintPath>lib\Cyotek.Windows.Forms.ImageBox.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zlib.Core">
+      <HintPath>lib\Ionic.Zlib.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>lib\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Pfim">
+      <HintPath>lib\Pfim.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>lib\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="PhotoSauce.MagicScaler">
+      <HintPath>lib\PhotoSauce.MagicScaler.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <HintPath>lib\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.Bcl.HashCode">
+      <HintPath>lib\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="zlibnet">
+      <HintPath>lib\zlibnet.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "DhJGPqvfs5Q=",
+  "success": false,
+  "projectFilePath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\CoreAssemblyInspect.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "message": "Não é possível carregar o índice de serviço para a origem https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\CoreAssemblyInspect.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\CoreAssemblyInspect.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Não é possível encontrar o pacote Microsoft.NETFramework.ReferenceAssemblies. Não existe nenhum pacote com esta ID nas origens: nuget.org",
+      "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\CoreAssemblyInspect.csproj",
+      "filePath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\CoreAssemblyInspect.csproj",
+      "libraryId": "Microsoft.NETFramework.ReferenceAssemblies",
+      "targetGraphs": [
+        "net481",
+        "net481/win-x86"
+      ]
+    }
+  ]
+}

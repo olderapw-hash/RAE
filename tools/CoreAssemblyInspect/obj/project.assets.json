@@ -1,0 +1,92 @@
+{
+  "version": 4,
+  "targets": {
+    "net481": {},
+    "net481/win-x86": {}
+  },
+  "libraries": {},
+  "projectFileDependencyGroups": {
+    "net481": [
+      "Microsoft.NETFramework.ReferenceAssemblies >= 1.0.3"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\CodexSandboxOffline\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\CoreAssemblyInspect.csproj",
+      "projectName": "CoreAssemblyInspect",
+      "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\CoreAssemblyInspect.csproj",
+      "packagesPath": "C:\\Users\\CodexSandboxOffline\\.nuget\\packages\\",
+      "outputPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\CoreAssemblyInspect\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\mende\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net481"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net481": {
+          "framework": "net481",
+          "targetAlias": "net481",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.300"
+    },
+    "frameworks": {
+      "net481": {
+        "framework": "net481",
+        "targetAlias": "net481",
+        "dependencies": {
+          "Microsoft.NETFramework.ReferenceAssemblies": {
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[1.0.3, )",
+            "autoReferenced": true
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302\\RuntimeIdentifierGraph.json"
+      }
+    },
+    "runtimes": {
+      "win-x86": {
+        "#import": []
+      }
+    }
+  },
+  "logs": [
+    {
+      "code": "NU1801",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Não é possível carregar o índice de serviço para a origem https://api.nuget.org/v3/index.json."
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Não é possível encontrar o pacote Microsoft.NETFramework.ReferenceAssemblies. Não existe nenhum pacote com esta ID nas origens: nuget.org",
+      "libraryId": "Microsoft.NETFramework.ReferenceAssemblies",
+      "targetGraphs": [
+        "net481",
+        "net481/win-x86"
+      ]
+    }
+  ]
+}

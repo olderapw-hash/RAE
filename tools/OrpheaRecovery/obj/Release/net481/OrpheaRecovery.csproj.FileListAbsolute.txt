@@ -1,0 +1,10 @@
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\bin\Release\net481\Recuperar Orphea Core.exe.config
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\bin\Release\net481\Recuperar Orphea Core.exe
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\bin\Release\net481\Recuperar Orphea Core.pdb
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\obj\Release\net481\OrpheaRecovery.csproj.AssemblyReference.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\obj\Release\net481\OrpheaRecovery.GeneratedMSBuildEditorConfig.editorconfig
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\obj\Release\net481\OrpheaRecovery.AssemblyInfoInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\obj\Release\net481\OrpheaRecovery.AssemblyInfo.cs
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\obj\Release\net481\OrpheaRecovery.csproj.CoreCompileInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\obj\Release\net481\Recuperar Orphea Core.exe
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaRecovery\obj\Release\net481\Recuperar Orphea Core.pdb

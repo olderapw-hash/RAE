@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\OrpheaLayoutPreview\\OrpheaLayoutPreview.csproj": {}
+  },
+  "projects": {
+    "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\OrpheaLayoutPreview\\OrpheaLayoutPreview.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\OrpheaLayoutPreview\\OrpheaLayoutPreview.csproj",
+        "projectName": "Orphea Layout Preview",
+        "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\OrpheaLayoutPreview\\OrpheaLayoutPreview.csproj",
+        "packagesPath": "C:\\Users\\mende\\.nuget\\packages\\",
+        "outputPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\OrpheaLayoutPreview\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\mende\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net481"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net481": {
+            "framework": "net481",
+            "targetAlias": "net481",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net481": {
+          "framework": "net481",
+          "targetAlias": "net481",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302\\RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

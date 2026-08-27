@@ -1,0 +1,38 @@
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\configs\PW\PW_pt.csv
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\configs\PW\configs\PW_1.7.4_v352.cfg
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\ElementsRoundTripTest.exe.config
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\ElementsRoundTripTest.exe
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\ElementsRoundTripTest.pdb
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\System.Buffers.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\System.Memory.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\System.Numerics.Vectors.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\System.Resources.Extensions.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\System.Runtime.CompilerServices.Unsafe.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Universal data Editor.exe
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\NCalc.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Yandex.Translate.NET.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\SevenZipSharp.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Pfim.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\PhotoSauce.MagicScaler.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Ionic.Zlib.Core.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\zlib.net.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Cyotek.Windows.Forms.ImageBox.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Microsoft.Bcl.HashCode.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Microsoft.mshtml.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Newtonsoft.Json.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\zlibnet.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\ICSharpCode.SharpZipLib.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\IndexRange.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\System.Threading.Tasks.Extensions.dll
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Universal data Editor.pdb
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\bin\Release\net481\Universal data Editor.exe.config
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.csproj.AssemblyReference.cache
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.csproj.SuggestedBindingRedirects.cache
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.exe.config
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.AssemblyInfoInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.AssemblyInfo.cs
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.csproj.CoreCompileInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\Elements.13D6756B.Up2Date
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.exe
+C:\174\RAE\Rody's Angelica Editor\tools\ElementsRoundTripTest\obj\Release\net481\ElementsRoundTripTest.pdb

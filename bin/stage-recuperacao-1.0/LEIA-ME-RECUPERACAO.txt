@@ -1,0 +1,22 @@
+ORPHEA CORE 1.0 — PACOTE DE RECUPERAÇÃO
+
+Este pacote acompanha a edição comercial para Perfect World 1.7.4.
+
+1. Feche completamente o Orphea Core.
+2. Execute "Recuperar Orphea Core.exe".
+3. Confira a instalação detectada e a versão disponível no backup.
+4. Use "Restaurar última versão válida" somente quando uma atualização ou
+   instalação não iniciar corretamente.
+5. O recuperador cria uma cópia de segurança adicional antes da restauração.
+
+Se não houver backup válido, execute o instalador comercial e escolha a opção
+de reparar/atualizar. Os arquivos pessoais, licenças e backups do usuário não
+devem ser apagados manualmente.
+
+Pastas utilizadas:
+- Instalação: escolhida durante a instalação.
+- Backups: %LOCALAPPDATA%\OrpheaCore\backups
+- Segurança da recuperação: %LOCALAPPDATA%\OrpheaCore\recovery
+- Logs: %LOCALAPPDATA%\OrpheaCore\logs
+
+Compatibilidade: Perfect World 1.7.4, elements.data v352 e tasks.data v189.

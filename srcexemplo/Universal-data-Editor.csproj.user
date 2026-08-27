@@ -1,0 +1,308 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="ActionsHistoryViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddonsEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddonsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CategorySelector_FW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CategorySelector_PW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ChangeValuesWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ClassMaskWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ConfigsComparer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ConfigWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CPKProtectionWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DebugWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Domain2Editor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DropEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ElementsPermissionsEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EquipSlotMaskWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ExtraDropEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FastImageSelector\FastImageSelectorWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FavoritesEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FoodMaskWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ImageCombo.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="GShopEditor_FW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="GShopEditor_PW.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="IconsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ImmunitiesWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ImportModeSelector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InputWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ItemsToolTip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ItemsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="JoinWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\BlackForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\ButtonA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\ButtonB.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\ButtonC.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\ButtonD.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\ButtonE.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\ComboBoxA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\DateTimePickerA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\DraggableDataGridView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\MenuStripA.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\NumericUpDownEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\TabControlZ.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\TextBoxEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\ToolStripEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY.Components\UpdatesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY\CheckBoxZ.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LBLIBRARY\TextBoxWithButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="LinkingWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ListBoxWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ModelSelector.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NextAIPolicyEditor2\ClassMaskGenerator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NextAIPolicyEditor2\ConditionWin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NextAIPolicyEditor2\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NextAIPolicyEditor2\SearchUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NPCFlagsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NpcGenDataEditor\DynamicObjectsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NpcGenDataEditor\MobsNpcsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NpcGenDataEditor\NPCGenEditorLukaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NpcGenDataEditor\ShowLocationWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NPCGenEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OctetsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OperationsByID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PathEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PCKProtectionWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ProbsEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RecipesPreview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReplaceWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RSGlobal\DataGridViewEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="RSGlobal\ListViewEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="RSGlobal\NumericUpDownEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="RSGlobal\PanelEx.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="RulesWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SettingsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SkillsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit.Controls\ControlCOMPARE_KEY_VALUE.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="sTASKedit.Controls\Controltask_tm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\MainEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\PlayerWantedForceWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\PlayerWantedOccupationsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\ProbabilityEditorWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\ReplaceTextWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\ReplaceWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SaveAsWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectBuffIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectGrowthTargetWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectItemIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectRelayStationIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectSkillIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectTaskDescriptionIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectTransformedFormIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SelectWorldIdWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="sTASKedit\SetingFilesPathWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StoreStatusWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TasksWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TasksWindowWithType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TranslationWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="ClassMaskWindow.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Update="ImmunitiesWindow.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Update="InputWindow.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

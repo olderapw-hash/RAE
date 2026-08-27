@@ -1,0 +1,9 @@
+ORPHEA CORE — TERMOS DE LICENÇA (EDIÇÃO 2026)
+
+A licença concede ao titular e aos dispositivos autorizados o direito de usar o Orphea Core durante sua vigência. Ela é vinculada à conta e não transfere propriedade do software.
+
+O titular é responsável por proteger suas credenciais, preservar backups e validar os arquivos em ambiente de testes antes da publicação. O software pode registrar sessão, dispositivo e ações administrativas para segurança e suporte.
+
+Pacotes oficiais são verificados por assinatura e integridade. A licença ou sessão pode ser encerrada quando expirar, for revogada ou exceder o limite autorizado de dispositivos.
+
+O uso continuado confirma a ciência destas condições e das regras comerciais definidas pelo fornecedor da licença.

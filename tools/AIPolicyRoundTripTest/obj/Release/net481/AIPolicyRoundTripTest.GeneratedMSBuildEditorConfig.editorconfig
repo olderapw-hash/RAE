@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = AIPolicyRoundTripTest
+build_property.ProjectDir = C:\174\RAE\Rody's Angelica Editor\tools\AIPolicyRoundTripTest\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

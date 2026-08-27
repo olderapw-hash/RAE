@@ -1,0 +1,355 @@
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Universal data Editor.exe.config
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Universal data Editor.exe
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Universal data Editor.pdb
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\System.Buffers.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\System.Memory.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\System.Numerics.Vectors.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\System.Resources.Extensions.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Cyotek.Windows.Forms.ImageBox.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\ICSharpCode.SharpZipLib.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Ionic.Zlib.Core.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Microsoft.Bcl.HashCode.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Microsoft.mshtml.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\NCalc.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Newtonsoft.Json.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Pfim.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\PhotoSauce.MagicScaler.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\SevenZipSharp.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\Yandex.Translate.NET.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\zlib.net.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\zlibnet.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\System.Threading.Tasks.Extensions.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481\IndexRange.dll
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal-data-Editor.csproj.AssemblyReference.cache
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal-data-Editor.csproj.SuggestedBindingRedirects.cache
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal data Editor.exe.config
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ActionsHistoryViewer.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\AddonsEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\AddonsWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\CategorySelector_FW.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\CategorySelector_PW.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ChangeValuesWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ClassMaskWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ConfigsComparer.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\CPKProtectionWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Domain2Editor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\DropEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ElementsPermissionsEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\EquipSlotMaskWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ExtraDropEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\FavoritesEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\FoodMaskWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\GShopEditor_FW.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\GShopEditor_PW.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\IconsWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ImmunitiesWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ImportModeSelector.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\InputWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ItemsToolTip.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ItemsWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\JoinWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\LinkingWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ListBoxWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\MainWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ModelSelector.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\NPCFlagsWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\NpcGenDataEditor.DynamicObjectsForm.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\NpcGenDataEditor.LBLIBRARY.Properties.Resources.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\NpcGenDataEditor.MobsNpcsForm.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\NpcGenDataEditor.NPCGenEditorLukaForm.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\NpcGenDataEditor.ShowLocationWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\NPCGenEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\OctetsWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\OperationsByID.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\PathEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\PCKProtectionWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ProbsEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Properties.Resources.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\RecipesPreview.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\ReplaceWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\SettingsWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\SkillsWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\sTASKedit.Forms.SetingFilesPathWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\sTASKedit.MainEditor.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\TasksWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\TasksWindowWithType.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\TranslationWindow.resources
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal-data-Editor.csproj.GenerateResource.cache
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal-data-Editor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal-data-Editor.csproj.CoreCompileInputs.cache
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universa.860CAFEF.Up2Date
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal data Editor.exe
+C:\Users\Thatako\Desktop\RAE\src\obj\Debug\net481\Universal data Editor.pdb
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Universal data Editor.exe.config
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Universal data Editor.exe
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Universal data Editor.pdb
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\System.Buffers.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\System.Memory.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\System.Numerics.Vectors.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\System.Resources.Extensions.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Cyotek.Windows.Forms.ImageBox.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\ICSharpCode.SharpZipLib.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Ionic.Zlib.Core.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Microsoft.Bcl.HashCode.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Microsoft.mshtml.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\NCalc.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Newtonsoft.Json.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Pfim.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\PhotoSauce.MagicScaler.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\SevenZipSharp.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\Yandex.Translate.NET.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\zlib.net.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\zlibnet.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\System.Threading.Tasks.Extensions.dll
+C:\Users\Thatako\Desktop\RAE\src\bin\Debug\net481_temp\IndexRange.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Universal data Editor.exe.config
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Universal data Editor.exe
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Universal data Editor.pdb
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\System.Buffers.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\System.Memory.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\System.Numerics.Vectors.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\System.Resources.Extensions.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Cyotek.Windows.Forms.ImageBox.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\ICSharpCode.SharpZipLib.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Ionic.Zlib.Core.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Microsoft.Bcl.HashCode.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Microsoft.mshtml.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\NCalc.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Newtonsoft.Json.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Pfim.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\PhotoSauce.MagicScaler.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\SevenZipSharp.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\Yandex.Translate.NET.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\zlib.net.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\bin\Debug\net481\zlibnet.dll
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal-data-Editor.csproj.AssemblyReference.cache
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal-data-Editor.csproj.SuggestedBindingRedirects.cache
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal data Editor.exe.config
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ActionsHistoryViewer.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\AddonsEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\AddonsWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\CategorySelector_FW.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\CategorySelector_PW.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ChangeValuesWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ClassMaskWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ConfigsComparer.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\CPKProtectionWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Domain2Editor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\DropEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ElementsPermissionsEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\EquipSlotMaskWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ExtraDropEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\FavoritesEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\FoodMaskWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\GShopEditor_FW.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\GShopEditor_PW.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\IconsWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ImmunitiesWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ImportModeSelector.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\InputWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ItemsToolTip.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ItemsWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\JoinWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\LinkingWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ListBoxWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\MainWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ModelSelector.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\NPCFlagsWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\NpcGenDataEditor.DynamicObjectsForm.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\NpcGenDataEditor.LBLIBRARY.Properties.Resources.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\NpcGenDataEditor.MobsNpcsForm.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\NpcGenDataEditor.NPCGenEditorLukaForm.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\NpcGenDataEditor.ShowLocationWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\NPCGenEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\OctetsWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\OperationsByID.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\PathEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\PCKProtectionWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ProbsEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Properties.Resources.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\RecipesPreview.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\ReplaceWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\SettingsWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\SkillsWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\sTASKedit.Forms.SetingFilesPathWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\sTASKedit.MainEditor.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\TasksWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\TasksWindowWithType.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\TranslationWindow.resources
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal-data-Editor.csproj.GenerateResource.cache
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal-data-Editor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal-data-Editor.csproj.CoreCompileInputs.cache
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universa.860CAFEF.Up2Date
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal data Editor.exe
+C:\Users\PavaroTTi\Downloads\src-rae\src\obj\Debug\net481\Universal data Editor.pdb
+C:\rae source\srcv3\bin\Debug\net481\Universal data Editor.exe.config
+C:\rae source\srcv3\bin\Debug\net481\Universal data Editor.exe
+C:\rae source\srcv3\bin\Debug\net481\Universal data Editor.pdb
+C:\rae source\srcv3\bin\Debug\net481\System.Buffers.dll
+C:\rae source\srcv3\bin\Debug\net481\System.Memory.dll
+C:\rae source\srcv3\bin\Debug\net481\System.Numerics.Vectors.dll
+C:\rae source\srcv3\bin\Debug\net481\System.Resources.Extensions.dll
+C:\rae source\srcv3\bin\Debug\net481\System.Runtime.CompilerServices.Unsafe.dll
+C:\rae source\srcv3\bin\Debug\net481\Cyotek.Windows.Forms.ImageBox.dll
+C:\rae source\srcv3\bin\Debug\net481\ICSharpCode.SharpZipLib.dll
+C:\rae source\srcv3\bin\Debug\net481\Ionic.Zlib.Core.dll
+C:\rae source\srcv3\bin\Debug\net481\Microsoft.Bcl.HashCode.dll
+C:\rae source\srcv3\bin\Debug\net481\Microsoft.mshtml.dll
+C:\rae source\srcv3\bin\Debug\net481\NCalc.dll
+C:\rae source\srcv3\bin\Debug\net481\Newtonsoft.Json.dll
+C:\rae source\srcv3\bin\Debug\net481\Pfim.dll
+C:\rae source\srcv3\bin\Debug\net481\PhotoSauce.MagicScaler.dll
+C:\rae source\srcv3\bin\Debug\net481\SevenZipSharp.dll
+C:\rae source\srcv3\bin\Debug\net481\Yandex.Translate.NET.dll
+C:\rae source\srcv3\bin\Debug\net481\zlib.net.dll
+C:\rae source\srcv3\bin\Debug\net481\zlibnet.dll
+C:\rae source\srcv3\obj\Debug\net481\Universal-data-Editor.csproj.AssemblyReference.cache
+C:\rae source\srcv3\obj\Debug\net481\Universal-data-Editor.csproj.SuggestedBindingRedirects.cache
+C:\rae source\srcv3\obj\Debug\net481\Universal data Editor.exe.config
+C:\rae source\srcv3\obj\Debug\net481\ActionsHistoryViewer.resources
+C:\rae source\srcv3\obj\Debug\net481\AddonsEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\AddonsWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\CategorySelector_FW.resources
+C:\rae source\srcv3\obj\Debug\net481\CategorySelector_PW.resources
+C:\rae source\srcv3\obj\Debug\net481\ChangeValuesWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ClassMaskWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ConfigsComparer.resources
+C:\rae source\srcv3\obj\Debug\net481\CPKProtectionWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\Domain2Editor.resources
+C:\rae source\srcv3\obj\Debug\net481\DropEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\ElementsPermissionsEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\EquipSlotMaskWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ExtraDropEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\FavoritesEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\FoodMaskWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\GShopEditor_FW.resources
+C:\rae source\srcv3\obj\Debug\net481\GShopEditor_PW.resources
+C:\rae source\srcv3\obj\Debug\net481\IconsWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ImmunitiesWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ImportModeSelector.resources
+C:\rae source\srcv3\obj\Debug\net481\InputWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ItemsToolTip.resources
+C:\rae source\srcv3\obj\Debug\net481\ItemsWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\JoinWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\LinkingWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ListBoxWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\MainWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ModelSelector.resources
+C:\rae source\srcv3\obj\Debug\net481\NPCFlagsWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\NpcGenDataEditor.DynamicObjectsForm.resources
+C:\rae source\srcv3\obj\Debug\net481\NpcGenDataEditor.LBLIBRARY.Properties.Resources.resources
+C:\rae source\srcv3\obj\Debug\net481\NpcGenDataEditor.MobsNpcsForm.resources
+C:\rae source\srcv3\obj\Debug\net481\NpcGenDataEditor.NPCGenEditorLukaForm.resources
+C:\rae source\srcv3\obj\Debug\net481\NpcGenDataEditor.ShowLocationWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\NPCGenEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\OctetsWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\OperationsByID.resources
+C:\rae source\srcv3\obj\Debug\net481\PathEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\PCKProtectionWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\ProbsEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\Properties.Resources.resources
+C:\rae source\srcv3\obj\Debug\net481\RecipesPreview.resources
+C:\rae source\srcv3\obj\Debug\net481\ReplaceWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\SettingsWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\SkillsWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\sTASKedit.Forms.SetingFilesPathWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\sTASKedit.MainEditor.resources
+C:\rae source\srcv3\obj\Debug\net481\TasksWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\TasksWindowWithType.resources
+C:\rae source\srcv3\obj\Debug\net481\TranslationWindow.resources
+C:\rae source\srcv3\obj\Debug\net481\Universal-data-Editor.csproj.GenerateResource.cache
+C:\rae source\srcv3\obj\Debug\net481\Universal-data-Editor.GeneratedMSBuildEditorConfig.editorconfig
+C:\rae source\srcv3\obj\Debug\net481\Universal-data-Editor.csproj.CoreCompileInputs.cache
+C:\rae source\srcv3\obj\Debug\net481\Universa.860CAFEF.Up2Date
+C:\rae source\srcv3\obj\Debug\net481\Universal data Editor.exe
+C:\rae source\srcv3\obj\Debug\net481\Universal data Editor.pdb
+C:\rae source\srcv3\bin\Debug\net481\System.Threading.Tasks.Extensions.dll
+C:\rae source\srcv3\bin\Debug\net481\IndexRange.dll
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal data Editor.exe
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal data Editor.pdb
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Universal data Editor.exe.config
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Universal data Editor.exe
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Universal data Editor.pdb
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\System.Buffers.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\System.Memory.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\System.Numerics.Vectors.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\System.Resources.Extensions.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\System.Runtime.CompilerServices.Unsafe.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Cyotek.Windows.Forms.ImageBox.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\ICSharpCode.SharpZipLib.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Ionic.Zlib.Core.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Microsoft.Bcl.HashCode.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Microsoft.mshtml.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\NCalc.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Newtonsoft.Json.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Pfim.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\PhotoSauce.MagicScaler.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\SevenZipSharp.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\Yandex.Translate.NET.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\zlib.net.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\zlibnet.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\System.Threading.Tasks.Extensions.dll
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\IndexRange.dll
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal-data-Editor.csproj.AssemblyReference.cache
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal-data-Editor.csproj.SuggestedBindingRedirects.cache
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal data Editor.exe.config
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ActionsHistoryViewer.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\AddonsEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\AddonsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\CategorySelector_FW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\CategorySelector_PW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ChangeValuesWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ClassMaskWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ConfigsComparer.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\CPKProtectionWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Domain2Editor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\DropEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ElementsPermissionsEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\EquipSlotMaskWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ExtraDropEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\FavoritesEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\FoodMaskWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\GShopEditor_FW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\GShopEditor_PW.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\IconsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ImmunitiesWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ImportModeSelector.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\InputWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ItemsToolTip.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ItemsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\JoinWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\LinkingWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ListBoxWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\MainWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ModelSelector.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\NPCFlagsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\NpcGenDataEditor.DynamicObjectsForm.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\NpcGenDataEditor.LBLIBRARY.Properties.Resources.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\NpcGenDataEditor.MobsNpcsForm.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\NpcGenDataEditor.NPCGenEditorLukaForm.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\NpcGenDataEditor.ShowLocationWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\NPCGenEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\OctetsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\OperationsByID.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\PathEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\PCKProtectionWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ProbsEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Properties.Resources.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\RecipesPreview.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\ReplaceWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\SettingsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\SkillsWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\sTASKedit.Forms.SetingFilesPathWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\sTASKedit.MainEditor.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\TasksWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\TasksWindowWithType.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\TranslationWindow.resources
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal-data-Editor.csproj.GenerateResource.cache
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal-data-Editor.GeneratedMSBuildEditorConfig.editorconfig
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universal-data-Editor.csproj.CoreCompileInputs.cache
+C:\174\RAE\Rody's Angelica Editor\obj\Debug\net481\Universa.860CAFEF.Up2Date
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\configs\PW\configs\PW_1.7.4_v352.cfg
+C:\174\RAE\Rody's Angelica Editor\bin\Debug\net481\configs\PW\PW_pt.csv

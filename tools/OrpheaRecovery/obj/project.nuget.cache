@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "xlZa0Z2GYiU=",
+  "success": true,
+  "projectFilePath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\OrpheaRecovery\\OrpheaRecovery.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\CodexSandboxOffline\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\CodexSandboxOffline\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net481\\1.0.3\\microsoft.netframework.referenceassemblies.net481.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

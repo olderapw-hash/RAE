@@ -1,0 +1,10 @@
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\bin\Release\net481\Orphea Layout Preview.exe.config
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\bin\Release\net481\Orphea Layout Preview.exe
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\bin\Release\net481\Orphea Layout Preview.pdb
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\obj\Release\net481\OrpheaLayoutPreview.csproj.AssemblyReference.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\obj\Release\net481\OrpheaLayoutPreview.GeneratedMSBuildEditorConfig.editorconfig
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\obj\Release\net481\OrpheaLayoutPreview.AssemblyInfoInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\obj\Release\net481\OrpheaLayoutPreview.AssemblyInfo.cs
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\obj\Release\net481\OrpheaLayoutPreview.csproj.CoreCompileInputs.cache
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\obj\Release\net481\Orphea Layout Preview.exe
+C:\174\RAE\Rody's Angelica Editor\tools\OrpheaLayoutPreview\obj\Release\net481\Orphea Layout Preview.pdb

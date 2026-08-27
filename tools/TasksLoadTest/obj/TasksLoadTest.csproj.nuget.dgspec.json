@@ -1,0 +1,138 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\TasksLoadTest\\TasksLoadTest.csproj": {}
+  },
+  "projects": {
+    "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\TasksLoadTest\\TasksLoadTest.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\TasksLoadTest\\TasksLoadTest.csproj",
+        "projectName": "TasksLoadTest",
+        "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\TasksLoadTest\\TasksLoadTest.csproj",
+        "packagesPath": "C:\\Users\\mende\\.nuget\\packages\\",
+        "outputPath": "C:\\174\\RAE\\Rody's Angelica Editor\\tools\\TasksLoadTest\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\mende\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net481"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net481": {
+            "framework": "net481",
+            "targetAlias": "net481",
+            "projectReferences": {
+              "C:\\174\\RAE\\Rody's Angelica Editor\\Universal-data-Editor.csproj": {
+                "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\Universal-data-Editor.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net481": {
+          "framework": "net481",
+          "targetAlias": "net481",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302\\RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x86": {
+          "#import": []
+        }
+      }
+    },
+    "C:\\174\\RAE\\Rody's Angelica Editor\\Universal-data-Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\174\\RAE\\Rody's Angelica Editor\\Universal-data-Editor.csproj",
+        "projectName": "Universal data Editor",
+        "projectPath": "C:\\174\\RAE\\Rody's Angelica Editor\\Universal-data-Editor.csproj",
+        "packagesPath": "C:\\Users\\mende\\.nuget\\packages\\",
+        "outputPath": "C:\\174\\RAE\\Rody's Angelica Editor\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\mende\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net481"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net481": {
+            "framework": "net481",
+            "targetAlias": "net481",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.300"
+      },
+      "frameworks": {
+        "net481": {
+          "framework": "net481",
+          "targetAlias": "net481",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )"
+            },
+            "System.Memory": {
+              "target": "Package",
+              "version": "[4.6.3, )"
+            },
+            "System.Resources.Extensions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "System.Runtime.CompilerServices.Unsafe": {
+              "target": "Package",
+              "version": "[6.1.2, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302\\RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
+        }
+      }
+    }
+  }
+}
